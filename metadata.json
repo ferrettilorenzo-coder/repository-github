@@ -1,0 +1,5 @@
+{
+  "name": "Sentix Dashboard",
+  "description": "A high-performance customer sentiment dashboard using AI to analyze raw reviews, generate trend insights, word clouds, and actionable executive summaries.",
+  "requestFramePermissions": []
+}
